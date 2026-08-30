@@ -1,0 +1,101 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    min-height: 100vh;
+    overflow-x: hidden;
+    position: relative;
+    color: #f5f1e8;
+}
+
+/* ================= BACKGROUND ================= */
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+
+    background: url("kendle.png") center/cover no-repeat;
+    filter: brightness(0.75) blur(1px);
+
+    z-index: -1;
+}
+
+.everything{
+    width: 570px;
+    margin: 50px auto;
+    padding: 30px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    background: rgba(20, 20, 20, 0.45);
+    backdrop-filter: blur(10px);
+
+    border-radius: 18px;
+    border: 1px solid rgba(255,255,255,0.2);
+
+    box-shadow: 0 10px 40px rgba(0,0,0,0.5);
+
+    transition: 0.3s ease;
+}
+.everything:focus-within {
+    transform: scale(1.01);
+    box-shadow: 0 0 25px rgba(0,0,0,0.8),
+                0 0 40px rgba(255,255,255,0.15);
+    border: 1px solid rgba(255,255,255,0.5);
+}
+
+input::placeholder {
+    color: rgba(15, 11, 11, 0.9);
+    padding: 8px;
+}
+input{
+    height: 40px;
+   border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 8px;
+}
+h1{
+    font-size: 32px;
+    color: white;
+}
+p{
+    font-size:22px;
+    color:white;
+
+}
+.everything p{
+    color : white;
+}
+
+#subbtn{
+
+    padding: 12px;
+    font-size: 16px;
+    min-height: 44px;
+
+    margin-top: 10px;
+
+   background: rgba(40, 40, 40, 0.85);   /* grey-black */
+    color: #f2f2f2;
+
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 8px;
+
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+#subbtn:hover{
+    transform: translateY(-4px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+}

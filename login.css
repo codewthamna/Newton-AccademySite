@@ -1,0 +1,117 @@
+body.login-page {
+    position: relative;
+    min-height: 100vh;
+    background: url("college students.webp") center / cover no-repeat fixed;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+body.login-page::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: url("college students.webp") center / cover no-repeat;
+    filter: blur(6px);
+    transform: scale(1.05); /* prevents edge blur gaps */
+    z-index: -2;
+}
+/* dark overlay */
+body.login-page::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.3); /* control darkness here */
+    z-index: -1;
+}
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+.usersigninginfo{
+    
+    
+     width: 480px;
+    padding: 30px;
+    border-radius: 16px;
+    background: rgba(244, 244, 244, 0.5);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    font-family: arial;
+    color :black;
+        
+    
+}
+.usersigninginfo h1 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+.usersigninginfo div {
+    margin-bottom: 30px;
+}
+
+.usersigninginfo input {
+    width: 100%;
+    height: 42px;
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+#loginbtn {
+    width: 100%;
+    height: 44px;
+    border-radius: 10px;
+    border: none;
+    background: #2563eb;
+    color: white;
+    font-size: 17px;
+    cursor: pointer;
+}
+#loginbtn:hover {
+    background-color: rgb(0, 0, 200);
+}
+#oldlogin input[type="checkbox"]{
+width: 20px;
+    height: 20px;
+    margin:0;
+}
+#loginmsg{
+    margin-top: 10px;
+    
+    font-size: 14px;
+    text-align: center;
+    justify-content: center;
+}
+
+.usersigninginfo p {
+    margin-bottom: 20px;
+}
+#forget{
+    text-align:center;
+}
+#forget p{
+    color: black;
+   margin-top: 2px;
+    margin:auto;
+}
+
+
+
+
+.password-wrapper input {
+    width: 100%;
+    padding-right: 35px; /* space for eye */
+}
+
+.eye-btn {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    z-index: 10;              /* 🔥 VERY IMPORTANT */
+    pointer-events: auto;     /* 🔥 ENSURES CLICK WORKS */
+    font-size: 18px;
+}
+

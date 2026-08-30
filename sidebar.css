@@ -1,0 +1,160 @@
+#sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100vh;
+  width: 280px;
+
+  background: #0b0f1a;
+  transform: translateX(-100%);
+  transition: transform 0.35s ease;
+
+  z-index: 9999;
+}
+
+#sidebar-toggle {
+    pointer-events: auto;
+    cursor: pointer;
+}
+
+#sidebar.active {
+  transform: translateX(0);
+}
+
+.sidebar-menu {
+  list-style: none;
+  padding: 30px 20px;
+}
+
+.sidebar-menu li {
+  margin: 30px 0;
+}
+
+.sidebar-menu a {
+  color: #ddd;
+  text-decoration: none;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+.sidebar-menu a:hover {
+  color: #4da6ff;
+  text-shadow: 0 0 8px #4da6ff;
+}
+
+#lms{
+    color: white;
+    font-size: 22px;
+}
+
+/* ===== SIDEBAR HEADER ===== */
+.sidebar-header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    padding: 20px;
+    margin-bottom: 10px;
+
+    font-size: 22px;
+    font-weight: bold;
+    letter-spacing: 1px;
+
+    color: #ffffff;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.sidebar-header i {
+    font-size: 26px;
+    color: #1e6bff;
+}
+
+#sidebar-toggle {
+    background: none;
+    border: none;
+    cursor: pointer;
+
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+
+    position: absolute;
+    top: 20px;
+    right: 15px;
+
+    z-index: 2100;
+}
+
+#sidebar-toggle span {
+    width: 22px;
+    height: 2px;
+    background: #ffffff;
+    border-radius: 2px;
+    transition: 0.3s ease;
+}
+
+/* ===== ACCOUNT DROPDOWN ===== */
+.sidebar-menu .usersInfo {
+    position: relative;
+    margin: 30px 0;
+}
+
+.sidebar-menu .usersInfo .icon-btn {
+    background: none;
+    border: none;
+    color: #ddd;
+    font-size: 18px;
+    font-family: inherit;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    text-align: left;
+    padding: 0;
+    transition: 0.3s;
+}
+
+.sidebar-menu .usersInfo .icon-btn:hover {
+    color: #4da6ff;
+    text-shadow: 0 0 8px #4da6ff;
+}
+
+.sidebar-menu .usersInfo .icon-btn .fa-caret-down {
+    margin-left: auto;
+    transition: transform 0.3s ease;
+}
+
+.sidebar-menu .usersInfo .icon-btn.open .fa-caret-down {
+    transform: rotate(180deg);
+}
+
+.sidebar-menu .userInfoOptn {
+    list-style: none;
+    padding-left: 20px;
+    margin: 0;
+    max-height: 0;
+    overflow: hidden;
+    opacity: 0;
+    transition: max-height 0.3s ease, opacity 0.3s ease;
+}
+
+.sidebar-menu .userInfoOptn.open {
+    max-height: 200px;
+    opacity: 1;
+    margin-top: 16px;
+}
+
+.sidebar-menu .userInfoOptn li {
+    margin: 18px 0;
+}
+
+.sidebar-menu .userInfoOptn a {
+    color: #ddd;
+    font-size: 16px;
+}
+
+.sidebar-menu .userInfoOptn a:hover {
+    color: #4da6ff;
+    text-shadow: 0 0 8px #4da6ff;
+}

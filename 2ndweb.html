@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acadmey</title>
+    <link rel="stylesheet" href="style2.css">
+    <link rel="stylesheet" href="login.css">
+     <link rel="stylesheet" href="signup.css">
+     <link rel="stylesheet" href="sidebar.css">
+ <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+   
+</head>
+<body>
+    
+  <aside id="sidebar">
+    <button id="sidebar-toggle" aria-label="Close menu">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+
+    <!--  SIDEBAR HEADING -->
+    <div class="sidebar-header">
+        <i class="fa-solid fa-graduation-cap"></i>
+        <span id="lms">L M S</span>
+    </div>
+
+    <ul class="sidebar-menu">
+        <li><a href="lmsdashboard.php"><i class="fa-solid fa-gauge"></i> Dashboard</a></li>
+        <li><a href="mycourses.php"><i class="fa-solid fa-book"></i> My Courses</a></li>
+        <li><a href="students.php"><i class="fa-solid fa-users"></i> Students</a></li>
+        <li><a href="materials.php"><i class="fa-solid fa-folder"></i> Materials</a></li>
+        <li><a href="mycertificates.php"><i class="fa-solid fa-certificate"></i> Certificates</a></li>
+
+           <li class="usersInfo">
+            <button class="icon-btn" id="account-toggle" aria-expanded="false">
+                <i class="fa-solid fa-user"></i> Account
+                <i class="fa-solid fa-caret-down"></i>
+            </button>
+
+            <ul class="userInfoOptn" id="account-submenu">
+                <li><a href="profile.php"><i class="fa-solid fa-user"></i> Profile</a></li>
+                <li><a href="logoutStyle.php"><i class="fa-solid fa-right-from-bracket"></i> Logout</a></li>
+            </ul>
+        </li> 
+        
+       </ul>
+
+</aside>
+
+    <header>
+   <div class="navbar">
+    <div id="logo"> <a href="#" id="menuToggle" > <i class="fa-solid fa-atom"></i>  Newton Academy</a></div>
+  <div id="box1"><a href="2ndweb.html" id="nav-home"> Home</a></div>
+  <div id="box2"><a href="lock.html" id="nav-courses"> Courses</a></div>
+  <div id="box3"><a href="lock.html" id="nav-certificates"> Certifications</a></div>
+  <div id="box4"><a href="learn.html" id="nav-about"> About us</a></div>
+  <a href="loginaccadmy.php" id="login">Join Now</a>
+   <!--<button id="login">Join Now</button>-->
+   </div>
+    </header>
+
+    <main>
+<section id="home-section">
+<div class="text">
+    <h1> Welcome To Newton Academy </h1>
+    <h2>  Learn From Qualified Teachers</h2>
+    <h4>    " Unlock the power of Science with us and enjoy the beauty of Science with us" </h4>
+    <div class="btn-row">
+    <a href="form.php" id="enroll">Enroll now</a>
+    <a  href="learn.html" id="learn"> Learn More.. </a>
+
+</div>
+</div>
+</section>
+
+<section id="courses-section" class="courses">
+<h1> Our Courses</h1>
+<div class="course-grid" >
+
+    <div class="course-card">
+        <h2> Physics Fundamentals</h2>
+        <P> Mechanics, motion, energy, and real-world physics concepts.</P>
+    </div>
+    <div class="course-card">
+        <h2> Advance Mathematics</h2>
+        <p>Calculus, linear algebra, and problem-solving techniques.</p>
+    </div>
+  <div class="course-card">
+    <h2>General Chemistry</h2>
+    <p> Atomic Structure, Chemical Reactions</p>
+  </div>
+    <div class="course-card">
+        <h2>Programming for Scientists</h2>
+      <p>Learn C++ and Python for simulations and data analysis.</p>
+    </div>
+    <div class="course-card">
+        <h2>Cybersecurity Fundamentals</h2>
+      <p>Understand networks, security, and ethical hacking basics.</p>
+    </div>
+    <div class="course-card"> 
+        <h2>Astrophysics</h2>
+        <p>Learn about Dimensions,BlackHoles,Stars,and newly discoverd Planets</p>
+    </div>
+    <div class="course-card">
+      <h2>Robotics</h2>
+      <p>Learn robotics basics, sensors, and real-world automation.</p>
+    </div>
+    <div class="course-card">
+      <h2>Philosophy</h2>
+      <p>Develop logical thinking, ethics, reasoning, and problem-solving skills.</p>
+    </div>
+    </div>
+
+</section>
+
+<section id="certificates-section" class="certificates">
+  <h1>Our Certifications</h1>
+  <div class="certification-grid">
+    <div class="certification-card">
+      <img src="physics.jpg" alt="Physics Certificate">
+      <div class="certificate-text">
+      <h2>Physics Certificate</h2>
+      <p>Complete course and earn a certificate</p>
+      </div>
+    </div>
+
+      <div class="certification-card">
+      <img src="math.jpg" alt="Maths Certificate">
+      <div class="certificate-text">
+      <h2>Mathematics Certificate</h2>
+    <p>Complete course and earn a certificate</p>
+    </div>
+     </div>
+       <div class="certification-card">
+      <img src="chemistry.jpg" alt="Chemistry Certificate">
+      <div class="certificate-text">
+      <h2>Chemistry Certificate</h2>
+      <p>Complete course and earn a certificate</p>
+      </div>
+     </div>
+     <div class="certification-card">
+      <img src="coding.jpg" alt="Programming Certificate">
+      <div class="certificate-text">
+      <h2>Coding Certificate</h2>
+    <p>Complete course and earn a certificate</p>
+    </div>
+    </div>
+
+    <div class="certification-card">
+      <img src="hacking.webp" alt="Cybersecurity Certificate">
+      <div class="certificate-text">
+      <h2>Cybersecurity Certification</h2>
+    <p>Complete course and earn a certificate</p>
+    </div>
+    </div>
+    <div class="certification-card">
+      <img src="astro.jpg" alt="Astrophysics Certificate">
+      <div class="certificate-text">
+      <h2>Astrophysics</h2>
+    <p>Complete course and earn a certificate</p>
+      </div>
+
+    </div>
+  <div class="certification-card">
+    <img src="robotics.jpg" alt="Robotics Certificate">
+    <div class="certificate-text">
+      <h2>Robotics</h2>
+      <p>Complete course and earn a certificate</p>
+    </div>
+    </div>
+    <div class="certification-card">
+    <img src="philo.webp" alt="Philosophy Certificate">
+    <div class="certificate-text">
+      <h2>Philosophy</h2>
+      <p>Complete course and earn a certificate</p>
+    </div>
+  </div>
+  </div>
+  
+</section>
+
+</main>
+
+
+<footer id="footer-section" class="footer">
+    <h1>Why Choose Newton Academy?</h1>
+
+  <h3>
+    Newton Academy provides quality science education, experienced teachers,
+    practical learning, and modern teaching methods to help students grow
+    academically and professionally.
+  </h3>
+
+   <div class="social-icons">
+    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+    <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+  </div>
+
+</footer>
+<script src="accadmicInfo.js"></script>
+<script src="sidebar.js"></script>
+ <!-----<script src="login.js"></script>  ------>
+ <!------- <script src="signup.js"></script> --------->
+</body>
+</html>

@@ -1,0 +1,13 @@
+# Local environment / secrets
+.env
+.env.*
+
+# Database dumps
+*.sql
+
+# OS/editor junk
+.DS_Store
+Thumbs.db
+
+# Local development files
+*.log

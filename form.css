@@ -1,0 +1,192 @@
+/* ================= RESET ================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    min-height: 100vh;
+    overflow-x: hidden;
+    position: relative;
+    color: #f5f1e8;
+}
+
+/* ================= BACKGROUND ================= */
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+
+    background: url("kendle.png") center/cover no-repeat;
+    filter: brightness(0.75) blur(1px);
+
+    z-index: -1;
+}
+
+/* ================= TITLE ================= */
+#maintext {
+    margin-top: 20px;
+    text-align: center;
+    font-family: "Cinzel", serif;
+    font-size: 32px;
+    color: #f5f1e8;
+    text-shadow: 0 0 10px rgba(255,255,255,0.4);
+    transition: 0.3s ease;
+}
+
+#maintext:hover {
+    transform: translateY(-5px);
+    text-shadow: 0 10px 20px rgba(0,0,0,0.6);
+}
+
+/* ================= FORM BOX ================= */
+#bigbox {
+    width: 750px;
+    margin: 50px auto;
+    padding: 25px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+
+    background: rgba(20, 20, 20, 0.45);
+    backdrop-filter: blur(10px);
+
+    border-radius: 18px;
+    border: 1px solid rgba(255,255,255,0.2);
+
+    box-shadow: 0 10px 40px rgba(0,0,0,0.5);
+
+    transition: 0.3s ease;
+}
+
+/* glow on focus inside */
+#bigbox:focus-within {
+    transform: scale(1.01);
+    box-shadow: 0 0 25px rgba(0,0,0,0.8),
+                0 0 40px rgba(255,255,255,0.15);
+    border: 1px solid rgba(255,255,255,0.5);
+}
+
+/* ================= LABEL = ROW (label text + input side by side) ================= */
+label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 16px;
+    color: #f5f1e8;
+    margin-top: 5px;
+    margin-bottom: 6px;
+}
+
+
+#studentname label,
+#studentemail label,
+#studentpasword label,
+#studentfather label,
+#studentdob label,
+#studentmobile label,
+#studentgender label,
+#studentcourse label,
+#studentpic label,
+#studentcity label {
+    justify-content: flex-start;
+}
+
+/* ================= INPUTS (default) ================= */
+input, select {
+    flex: 1;
+    max-width: 400px;
+    padding: 8px;
+
+    background: rgba(0,0,0,0.35);
+    color: #f5f1e8;
+
+    border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 8px;
+
+    outline: none;
+    transition: 0.2s ease;
+}
+
+input::placeholder {
+    color: rgba(255,255,255,0.6);
+}
+
+/* focus effect */
+input:focus, select:focus {
+    border: 1px solid rgba(255,255,255,0.6);
+    box-shadow: 0 0 10px rgba(255,255,255,0.15);
+    background: rgba(0,0,0,0.5);
+}
+
+/* radio & checkbox */
+input[type="radio"],
+input[type="checkbox"] {
+    accent-color: #ffffff;
+    flex: none;
+    width: auto;
+}
+
+/* ================= PHONE FIELD: stop it being huge ================= */
+#studentmobile label {
+    flex-wrap: wrap;
+}
+
+#studentmobile input[name="countrycode"] {
+    flex: none;
+    width: 60px;
+    text-align: center;
+}
+
+#studentmobile input[name="phone"] {
+    flex: none;
+    width: 180px;
+}
+
+/* ================= REGISTER BUTTON ================= */
+#register {
+    padding: 10px;
+    width: 120px;
+    margin: 0 auto;
+
+    border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 8px;
+
+    background: rgba(0,0,0,0.4);
+    color: white;
+
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+#register:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+}
+
+/* ================= COURSE SPACING ================= */
+#studentcourse {
+    margin-top: 10px;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 600px) {
+    #bigbox {
+        width: 92%;
+    }
+    label {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    input, select {
+        max-width: 100%;
+        width: 100%;
+    }
+}

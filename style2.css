@@ -1,0 +1,363 @@
+*{
+    margin: 0;
+    font-family: arial;
+    box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+.navbar{
+     position: fixed;
+     width: 100%;
+     top: 0;
+    left: 0;
+   
+     z-index: 1000;
+    font-size: 17px;
+    display: flex;
+    justify-content:space-between;
+    gap: 20px;
+   /* gap: 160px; */
+    align-items: center;
+    /* padding: 20px 30px;  */
+     padding: 0 30px;
+     background-color: rgba(255, 255, 255, 0.6);
+     height: 60px;
+
+}
+.navbar a{
+    color: black;
+    text-decoration: none;
+   pointer-events: auto !important;
+    position: relative;
+    z-index: 1001;
+   margin-top: 0;
+   padding-top: 0;
+   white-space: nowrap;
+   
+}
+.navbar a:hover{
+    text-decoration: underline;
+    text-decoration-color: black;
+}
+
+.navbar * {
+  pointer-events: auto;
+}
+#login{
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;   
+    color:white;
+    background-color: rgb(53, 53, 249);
+    border-radius: 8px;
+    height: 40px;
+    width:120px;
+   
+    
+    cursor: pointer;
+    box-shadow: 0 0 10px rgba(53,53,249,0.6);
+    transition:0.3s; 
+   
+
+}
+
+#login:hover{
+     box-shadow:
+        0 0 15px rgba(53, 53, 249, 0.8),
+        0 0 30px rgba(53, 53, 249, 0.6),
+        0 0 60px rgba(53, 53, 249, 0.4);
+    transform: translateY(-3px);
+    text-decoration: none; 
+}
+
+#logo a{
+color: rgb(36, 36, 246);
+ font-size: 25px;
+ padding-left: 5px;
+ font-style: italic;
+ font-weight: bold;
+ text-decoration: none;
+ display: inline-flex;
+ 
+  transition: text-shadow 0.3s ease;
+   
+}
+
+#logo a:hover{
+    
+     text-shadow: 0 0 6px rgb(103, 103, 252);
+}
+body{
+    background-image: url("college students.webp");
+   background-size: cover;
+     background-repeat: no-repeat;
+    min-height: 100vh;
+    background-position: center;
+    background-attachment: fixed;
+     
+     
+}
+
+body::before{
+    content:"";
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background: rgba(0,0,0,0.45);
+    z-index:-1;
+    pointer-events: none; /* 🔥 MUST BE HERE */
+}
+.text{
+    color: white;
+    font-size: 25px;
+    gap: 20px;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    padding-top: 250px;
+    padding-left: 40px;
+   
+    
+}
+
+.text h1,
+h2 ,
+h4 {
+    
+   
+   color: white;
+}
+main{
+    height: 100vh;
+    height: auto;
+}
+
+.btn-row{
+    display: flex;
+    gap:18px;
+    margin-top: 10px;
+}
+.text button{
+    display: inline-block;
+}
+#enroll{
+    height: 40px;
+    width: 120px;
+    border-radius: 9px;
+    font-size: 14px;
+    text-align: center;
+    padding-top: 6px;
+    color: white;
+    border: 2px solid black;
+    background-color: rgb(33, 33, 255);
+     transition: text-shadow 0.3s ease;
+    text-decoration: none;
+    cursor: pointer;
+    
+}
+
+#learn{
+    
+height: 40px;
+    width: 120px;
+    border-radius: 9px;
+    font-size: 14px;
+    padding-top: 6px;
+    text-align: center;
+    text-decoration: none;
+    color: white;
+    border: 2px solid black;
+    background-color: transparent;
+    cursor: pointer;
+    transition: text-shadow 0.3s ease;
+
+}
+#learn:hover{
+ text-shadow: 0 0 4px rgb(246, 246, 248);   
+}
+#enroll:hover{
+ text-shadow: 0 0 4px rgb(251, 251, 251);     
+}
+
+.courses{
+
+ padding:250px 60px;
+ min-height: 100vh;
+ color: white;
+}
+.course-card h2{
+    color: white;
+}
+.courses h1{
+    text-align: center;
+    margin-bottom: 50px;
+    font-size:36px;
+
+}
+.course-grid{
+ display:grid;
+  grid-template-columns: repeat(auto-fit,minmax(250px, 1fr));
+  gap:30px;
+}
+
+.course-card{
+    background-color: white;
+    padding:40px;
+    border-radius:15px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+    transition:0.3s;
+    background: rgba(0,0,0,0.45); 
+  color: white;
+    overflow-wrap: break-word; /* wrap long words */
+    word-wrap: break-word;     /* older support */
+    hyphens: auto; 
+}
+
+
+.course-card:hover{
+    transform:translateY(-10px);
+}
+
+.certification-grid{
+    display:grid;
+    grid-template-columns: repeat(auto-fit ,minmax(250px,1fr));
+    gap:70px;
+}
+.certification-card{
+  background-color: white;
+  border-radius: 15px;
+  
+  box-shadow: 0 8px 25px rgba(0,0,0.15);
+  display:flex;
+   overflow-wrap: break-word; /* wrap long words */
+    word-wrap: break-word;  
+  flex-direction:column;
+  transition:transform 0.3s ease;
+  padding:0;
+  overflow: hidden;
+margin-right: 10px;
+margin-left: 10px;
+}
+
+.certification-card img{
+    width:100%;
+    height:200px;
+    object-fit: cover;
+    display:block;
+
+}
+
+.certificate-text{
+    padding:15px;
+    background:#fff;
+    text-align:center;
+    
+}
+.certification-card h2{
+    margin:0;
+    font-size:20px;
+    color:black;
+}
+.certificates h1{
+ font-size: 35px;
+ text-align: center;
+ color:white;
+ margin:80px;
+ 
+
+}
+
+.certification-card p{
+    margin-top:5px;
+    font-size:13px;
+    color:black;
+}
+
+.certification-card:hover {
+  transform: translateY(-10px);
+}
+.footer {
+   /* padding: 20px 20px;
+    padding-top: 10px;
+    text-align: center;
+    color: white;
+    height: auto;          
+    margin-top: 100px; 
+    /*     /* just below navbar */
+     display: flex;
+    flex-direction: column;
+    justify-content: center;   /* vertical center */
+    align-items: center;       /* horizontal center */
+
+    text-align: center;
+    color: white;
+
+    height: 100vh;             /* full screen */
+    padding: 10px;
+
+    margin-top: 0;
+}
+
+.footer h1{
+    font-size: 36px;
+    margin-bottom: 20px;
+    -webkit-text-stroke: 1px solid black;
+
+}
+.footer h1,
+.footer h3 {
+    margin: 0;
+}
+
+.footer h3{
+    font-size: 18px;
+    max-width: 800px;
+    margin: 0 auto 30px ;
+    -webkit-text-stroke: 0.6px black;
+}
+
+.social-icons{
+    display:flex;
+    justify-content: center;
+    gap:25px;
+
+}
+.social-icons a{
+    color:white;
+    font-size:24px;
+    transition:0.3s;
+
+}
+
+.social-icons a:hover{
+  transform: translateY(-5px);
+  text-shadow: 0 0 10px white;
+}
+
+#home-section,
+#courses-section,
+#footer-section {
+    margin-top: 0px;
+}
+
+
+header {
+    position: relative;
+    z-index: 1000;
+}
+
+#box1, #box2, #box3, #box4 {
+    position: relative;
+    z-index: 1001;
+}
+
+#box1 a, #box2 a, #box3 a, #box4 a {
+    display: block;
+    pointer-events: auto;
+    position: relative;
+    z-index: 1002;
+}

@@ -1,0 +1,122 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    min-height: 100vh;
+    overflow-x: hidden;
+    position: relative;
+    color: #f5f1e8;
+}
+
+/* ================= BACKGROUND ================= */
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+
+    background: url("unistudents.jpg") center/cover no-repeat;
+    filter: brightness(0.75) blur(1px);
+
+    z-index: -1;
+}
+.verify-section{
+    width: 570px;
+    max-width: 90%;
+    margin: 60px auto;
+    padding: 35px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    text-align: center;
+
+    background: rgba(247, 247, 247, 0.85);
+    backdrop-filter: blur(10px);
+
+    border-radius: 18px;
+    border: 1px solid rgba(0, 0, 0, 0.15);
+
+    box-shadow: 0 15px 45px rgba(0,0,0,0.45);
+
+    transition: 0.3s ease;
+}
+.verify-section:focus-within {
+    transform: scale(1.01);
+    box-shadow: 0 0 25px rgba(0,0,0,0.8),
+                0 0 40px rgba(255,255,255,0.15);
+    border: 1px solid rgba(255,255,255,0.5);
+}
+h1{
+   color: #111; 
+    font-size: 28px;
+    font-weight: 700;
+}
+p{
+   color: #555; /* soft grey */
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+#useremail {
+    font-weight: 600;
+    color: #333;
+}
+
+#spam{
+    
+    color: #555; /* soft grey */
+    font-size: 16px;
+}
+#boldspam{
+    font-weight: 700;
+    color: #222;
+}
+#mailbtn{
+    padding: 12px;
+    font-size: 16px;
+    min-height: 44px;
+
+    margin-top: 20px;
+
+   background: rgba(40, 40, 40, 0.9);   /* grey-black */
+    color: #f2f2f2;
+
+    border: none;
+    border-radius: 8px;
+
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+#mailbtn:hover{
+    transform: translateY(-4px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+}
+
+#emaillogo i {
+    font-size: 60px;
+    color: #1e6fd9;
+    transition: 0.3s ease;
+}
+
+/* shiny soft hover */
+#emaillogo i:hover {
+    color: #2f8cff;
+
+    text-shadow:
+        0 0 6px rgba(30, 109, 217, 0.35),
+        0 0 12px rgba(30, 109, 217, 0.25);
+
+    filter: drop-shadow(0 0 8px rgba(30, 109, 217, 0.25));
+
+    transform: translateY(-2px) scale(1.08);
+}
+
