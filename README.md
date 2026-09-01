@@ -110,3 +110,6 @@ Possible future improvements could include:
 Amna-Khan
 
 Newton Academy was developed as a personal learning project.
+## Live Demo
+
+[Visit Newton Academy](https://newtonacademy.ct.ws/Accadmywbsite/2ndweb.html)
